@@ -1,0 +1,19 @@
+name: SAAD Demo
+
+on: [push]
+
+jobs:
+  demo:
+    runs-on: windows-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Print message
+        shell: cmd
+        run: echo Hello SAAD
+
+      - name: List files
+        shell: cmd
+        run: dir
