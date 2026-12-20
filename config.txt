@@ -1,2 +1,1 @@
-Production config 
-Testing configuration 
+Main config 
